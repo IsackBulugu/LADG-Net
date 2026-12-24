@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, cite the LADG-Net manuscript when bibliographic details become available."
+title: "LADG-Net: Lesion-Protected Feature Stylization for Domain-Generalized Arecanut Leaf Disease Recognition"
+type: software
+version: "0.1.0-research"
+authors:
+  - family-names: Bulugu
+    given-names: Isack E.
+    orcid: "https://orcid.org/0000-0001-8899-4932"

@@ -1,0 +1,22 @@
+{
+  "archives": [
+    {
+      "filename": "LADG-Net_Results_42_46.zip",
+      "sha256": "ae01511d06d292bb577200bd3a60451284f77e620936e75e8aff3cb29072bc5e"
+    },
+    {
+      "filename": "LADG-Net_Ablation_Results.zip",
+      "sha256": "25738bd23f1ed9326a3fe26da96856a2bcf3a6678c81b7a0b668b66e786006a1"
+    }
+  ],
+  "evaluations": 100,
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "summary": "Arithmetic mean and sample standard deviation across seeds; group F1 uses a mean of stem means at fixed threshold 0.5.",
+  "scale": "Raw metrics in [0,1] except MCC [-1,1], LAC ratio and integer counts; table_ablation_percent is percent."
+}
